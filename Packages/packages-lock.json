@@ -51,13 +51,6 @@
       "dependencies": {},
       "url": "https://packages.unity.com"
     },
-    "com.unity.postprocessing": {
-      "version": "2.3.0",
-      "depth": 1,
-      "source": "registry",
-      "dependencies": {},
-      "url": "https://packages.unity.com"
-    },
     "com.unity.test-framework": {
       "version": "1.1.18",
       "depth": 0,
@@ -92,20 +85,6 @@
       "dependencies": {
         "com.unity.modules.ui": "1.0.0",
         "com.unity.modules.imgui": "1.0.0"
-      }
-    },
-    "org.wizardscode.character": {
-      "version": "file:D:/Unity Projects/3dtbd/Character-ReleaseStable",
-      "depth": 0,
-      "source": "local",
-      "dependencies": {}
-    },
-    "org.wizardscode.devlogger": {
-      "version": "file:F:/Unity Projects/WizardsCode/DevLogger-DevTest",
-      "depth": 0,
-      "source": "local",
-      "dependencies": {
-        "com.unity.postprocessing": "2.3.0"
       }
     },
     "com.unity.modules.ai": {
