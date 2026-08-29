@@ -1,0 +1,9 @@
+{
+  "name": "Animation (Unity 2020.1.15f1)",
+  "user": "ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "install": "bash ./.cursor/install.sh",
+  "start": "bash ./.cursor/start.sh"
+}
